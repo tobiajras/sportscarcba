@@ -1,12 +1,12 @@
 import type { Metadata } from 'next';
-import { Nunito_Sans, Roboto } from 'next/font/google';
+import { Alumni_Sans, Roboto } from 'next/font/google';
 import './globals.css';
 import { metadataCompany } from './constants/constants';
 import { ScrollToTopProvider } from '../components/ScrollToTopProvider';
 
-const nunitoSans = Nunito_Sans({
+const alumniSans = Alumni_Sans({
   subsets: ['latin'],
-  variable: '--font-nunito_sans',
+  variable: '--font-alumni_sans',
   weight: ['400'],
 });
 
@@ -30,7 +30,7 @@ export default function RootLayout({
   return (
     <html lang='es'>
       <body
-        className={`${nunitoSans.variable} ${roboto.variable} varible-nunito_sans font-nunito_sans bg-color-bg-primary text-color-text text-lg antialiased`}
+        className={`${alumniSans.variable} ${roboto.variable} variable-alumni_sans font-roboto bg-color-bg-primary text-color-text text-lg antialiased`}
       >
         <ScrollToTopProvider />
         {children}

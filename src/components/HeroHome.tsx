@@ -9,109 +9,124 @@ const HeroHome = () => {
   return (
     <section
       id='inicioSection'
-      className='flex justify-center overflow-hidden bg-black'
+      className='relative flex justify-center overflow-hidden bg-black md:min-h-[600px] lg:min-h-[700px]'
     >
-      <div className={`max-w-[1920px] w-full flex flex-col items-center z-10`}>
-        <div className='flex justify-center max-w-6xl lg:max-w-[1920px] w-full mx-4 sm:mx-6 md:mx-8 lg:mx-10'>
-          <article className='h-[460px] md:h-[480px] lg:h-[600px] xl:h-[680px] relative w-full flex flex-col items-center justify-center md:min-w-[430px] lg:min-w-[540px] z-20 px-4 md:px-8 lg:px-12'>
-            <HeroCarousel />
-            <div
-              className={`absolute w-full h-full top-0 -right-0 bg-black/70 md:bg-black/80 -z-20`}
-            ></div>
+      {/* Carousel de fondo */}
+      <div className='absolute inset-0 z-0'>
+        <HeroCarousel />
+      </div>
 
-            {/* Contenido principal centrado */}
-            <div className='flex flex-col items-center text-center max-w-4xl lg:max-w-5xl'>
-              {/* Título principal */}
-              <motion.div
-                initial={{ opacity: 0, y: 30 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6 }}
-                className='mb-4 md:mb-6'
-              >
-                <h2 className='text-[28px] sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold leading-tight text-nowrap'>
-                  <span className='text-color-primary-light'>
-                    Explorá nuestro catálogo,
-                  </span>
-                  <br />
-                  <span className='text-white'>
-                    encontrá el auto que buscas
-                  </span>
-                </h2>
-              </motion.div>
+      {/* Overlay gradiente */}
+      <div className='absolute inset-0 bg-gradient-to-br from-black/60 via-black/40 to-transparent z-10'></div>
+      <div className='absolute inset-0 bg-gradient-to-t from-black/80 via-black/50 to-transparent z-10'></div>
 
-              {/* Descripción */}
-              <motion.div
-                initial={{ opacity: 0, y: 30 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.2 }}
-                className='text-lg md:text-xl lg:text-2xl text-white mb-6 md:mb-8 leading-relaxed max-w-lg md:max-w-xl lg:max-w-2xl bg-color-primary/20 p-3 relative'
-              >
-                <p>
-                  Transformá tu experiencia de compra con nuestro catálogo de
-                  vehículos seleccionados, usados y 0km.
-                </p>
-                <div className='w-1 h-full bg-color-primary/80 absolute bottom-0 left-0'></div>
-              </motion.div>
+      {/* Contenido principal */}
+      <div className='relative z-20 w-full max-w-7xl mx-auto px-4 sm:px-6 md:px-8 lg:px-12 h-full'>
+        <div className='flex items-center justify-center md:min-h-[600px] lg:min-h-[700px] py-12 md:py-16 lg:py-20'>
+          {/* Contenido centrado */}
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8 }}
+            className='text-center'
+          >
+            {/* Badge/Etiqueta */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.2 }}
+              className='mb-3 lg:mb-4 inline-flex items-center gap-2 bg-color-primary/20 backdrop-blur-sm border border-color-primary/30 rounded-full px-4 py-2 mx-auto'
+            >
+              <span className='w-2 h-2 bg-color-primary rounded-full animate-pulse'></span>
+              <span className='text-color-primary-light text-sm md:text-base font-medium'>
+                Vehículos seleccionados
+              </span>
+            </motion.div>
 
-              {/* Botones de llamada a la acción */}
-              <motion.div
-                initial={{ opacity: 0, y: 30 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.4 }}
-                className='flex flex-col sm:flex-row gap-4 md:gap-6'
+            {/* Título principal */}
+            <motion.h1
+              initial={{ opacity: 0, y: 30 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: 0.3 }}
+              className='mb-1 lg:mb-2 text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-bold font-alumni_sans uppercase tracking-wide text-nowrap'
+            >
+              <span className='block text-white mb-2'>
+                Concesionaria Multimarca
+              </span>
+              <span className='block text-color-primary-light'>
+                Vehículos usados y 0km
+              </span>
+            </motion.h1>
+
+            {/* Descripción */}
+            <motion.p
+              initial={{ opacity: 0, y: 30 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: 0.4 }}
+              className='lg:mb-1 text-lg md:text-xl text-gray-300 leading-relaxed mx-auto max-w-xl'
+            >
+              Catálogo completo de vehículos usados y 0km. Encontrá el auto
+              perfecto para vos con la mejor atención.
+            </motion.p>
+
+            {/* Botones de acción */}
+            <motion.div
+              initial={{ opacity: 0, y: 30 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: 0.5 }}
+              className='flex flex-col sm:flex-row gap-4 pt-4 justify-center'
+            >
+              {/* Botón primario */}
+              <Link
+                href='/catalogo'
+                className='group relative overflow-hidden bg-color-primary hover:bg-color-primary-dark transition-all duration-300 rounded-lg px-8 py-4 shadow-lg hover:shadow-xl'
               >
-                {/* Botón primario */}
-                <Link
-                  href='/catalogo'
-                  className='group relative w-52 lg:w-60 py-4 md:py-5 bg-color-primary hover:bg-color-primary-dark transition-colors rounded-full shadow-lg'
+                <span
+                  className={`${
+                    company.dark ? 'text-white' : 'text-black'
+                  } relative z-10 flex items-center justify-center gap-2 font-semibold text-base md:text-lg`}
                 >
-                  <span
-                    className={`${
-                      company.dark ? 'text-white' : 'text-black'
-                    } relative z-10 flex items-center justify-center gap-1 sm:gap-2 md:gap-3 font-semibold text-lg md:text-xl`}
+                  Ver Catálogo
+                  <svg
+                    className='w-5 h-5 transition-transform group-hover:translate-x-1'
+                    fill='none'
+                    stroke='currentColor'
+                    viewBox='0 0 24 24'
                   >
-                    <span>Vehículos</span>
-                    <svg
-                      className='w-5 h-5 transition-transform group-hover:translate-x-1'
-                      fill='none'
-                      stroke='currentColor'
-                      viewBox='0 0 24 24'
-                    >
-                      <path
-                        strokeLinecap='round'
-                        strokeLinejoin='round'
-                        strokeWidth={2}
-                        d='M9 5l7 7-7 7'
-                      />
-                    </svg>
-                  </span>
-                </Link>
+                    <path
+                      strokeLinecap='round'
+                      strokeLinejoin='round'
+                      strokeWidth={2}
+                      d='M17 8l4 4m0 0l-4 4m4-4H3'
+                    />
+                  </svg>
+                </span>
+              </Link>
 
-                {/* Botón secundario */}
-                <Link
-                  href='/contacto'
-                  className='group relative w-52 lg:w-60 py-4 md:py-5 bg-transparent border-2 border-white hover:border-color-primary hover:bg-color-primary/10 rounded-full shadow-lg transition-colors'
-                >
-                  <span className='relative z-10 flex items-center justify-center gap-3 text-white hover:text-white font-semibold text-lg md:text-xl'>
-                    <span>Contactanos</span>
-                    <svg
-                      className='w-5 h-5 transition-transform group-hover:translate-x-1'
-                      fill='none'
-                      stroke='currentColor'
-                      viewBox='0 0 24 24'
-                    >
-                      <path
-                        strokeLinecap='round'
-                        strokeLinejoin='round'
-                        strokeWidth={2}
-                        d='M9 5l7 7-7 7'
-                      />
-                    </svg>
-                  </span>
-                </Link>
-              </motion.div>
-            </div>
-          </article>
+              {/* Botón secundario */}
+              <Link
+                href='/contacto'
+                className='group relative overflow-hidden bg-white/10 backdrop-blur-sm border border-white/20 hover:border-color-primary hover:bg-white/5 transition-all duration-300 rounded-lg px-8 py-4 shadow-lg hover:shadow-xl'
+              >
+                <span className='relative z-10 flex items-center justify-center gap-2 text-white font-semibold text-base md:text-lg'>
+                  Contacto
+                  <svg
+                    className='w-5 h-5 transition-transform group-hover:translate-x-1'
+                    fill='none'
+                    stroke='currentColor'
+                    viewBox='0 0 24 24'
+                  >
+                    <path
+                      strokeLinecap='round'
+                      strokeLinejoin='round'
+                      strokeWidth={2}
+                      d='M17 8l4 4m0 0l-4 4m4-4H3'
+                    />
+                  </svg>
+                </span>
+              </Link>
+            </motion.div>
+          </motion.div>
         </div>
       </div>
     </section>

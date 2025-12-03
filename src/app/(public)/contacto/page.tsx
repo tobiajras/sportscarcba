@@ -42,7 +42,7 @@ const ContactoPage = () => {
               company.secondaryColor
                 ? 'text-color-secondary-light'
                 : 'text-color-primary-light'
-            } text-2xl md:text-3xl lg:text-4xl mb-3 md:mb-4 lg:mb-6 font-anton tracking-wide`}
+            } font-alumni_sans uppercase font-semibold text-3xl md:text-4xl lg:text-5xl mb-3 md:mb-4 lg:mb-6 tracking-wide`}
           >
             Contacto
           </motion.h1>

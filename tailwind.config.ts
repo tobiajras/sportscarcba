@@ -10,13 +10,13 @@ const config: Config = {
   theme: {
     extend: {
       fontFamily: {
-        nunito_sans: ['var(--font-nunito_sans)', 'sans-serif'],
+        alumni_sans: ['var(--font-alumni_sans)', 'sans-serif'],
         roboto: ['var(--font-roboto)', 'sans-serif'],
       },
       colors: {
-        'color-primary': '#FB7207',
-        'color-primary-dark': '#F25E19',
-        'color-primary-light': '#FF8423',
+        'color-primary': '#55FF2B',
+        'color-primary-dark': '#2BEB00',
+        'color-primary-light': '#80FB09',
         'color-primary-admin': '#E9262C',
         'color-primary-dark-admin': '#F0161C',
         'color-secondary': '#144BFF',

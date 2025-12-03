@@ -5,8 +5,6 @@ import { company } from '@/app/constants/constants';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { motion } from 'framer-motion';
-import CompromisoIcon from '@/components/icons/CompromisoIcon';
-import CarIcon from '@/components/icons/CarIcon';
 
 const NosotrosPage = () => {
   return (
@@ -37,7 +35,7 @@ const NosotrosPage = () => {
               company.secondaryColor
                 ? 'text-color-secondary-light'
                 : 'text-color-primary-light'
-            } text-2xl md:text-3xl lg:text-4xl mb-3 md:mb-4 lg:mb-6 font-anton tracking-wide`}
+            } font-alumni_sans uppercase font-semibold text-3xl md:text-4xl lg:text-5xl mb-3 md:mb-4 lg:mb-6 tracking-wide`}
           >
             Nosotros
           </motion.h1>
@@ -53,7 +51,7 @@ const NosotrosPage = () => {
       </section>
 
       {/* Sección principal con imagen y texto */}
-      <section className='py-16 md:py-24 relative bg-black'>
+      <section className='py-16 md:py-24 relative'>
         <div className='max-w-7xl mx-auto px-4'>
           <div className='grid lg:grid-cols-2 gap-12 lg:gap-16 items-center'>
             {/* Imagen */}
@@ -75,10 +73,6 @@ const NosotrosPage = () => {
                 {/* Overlay sutil */}
                 <div className='absolute inset-0 bg-gradient-to-t from-black/20 to-transparent'></div>
               </div>
-
-              {/* Elementos decorativos */}
-              <div className='absolute -top-4 -right-4 w-24 h-24 bg-color-primary/20 rounded-full blur-xl'></div>
-              <div className='absolute -bottom-4 -left-4 w-32 h-32 bg-color-primary/10 rounded-full blur-2xl'></div>
             </motion.div>
 
             {/* Contenido */}
@@ -87,185 +81,170 @@ const NosotrosPage = () => {
               whileInView={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.8 }}
               viewport={{ once: true }}
-              className='space-y-8 max-w-lg md:max-w-2xl mx-auto'
+              className=''
             >
-              <div className='flex items-center gap-2 text-2xl md:text-3xl lg:text-4xl font-bold leading-tight mb-6'>
-                <h1 className=' text-color-primary-light'>{company.name}</h1>
+              {/* Título en dos líneas */}
+              <div className='flex'>
+                <h1 className='text-3xl md:text-4xl lg:text-5xl font-alumni_sans font-bold leading-tight mb-2 text-white uppercase'>
+                  <span>BIENVENIDOS A </span>
+                  <span className='text-color-primary-light'>
+                    {company.name.toUpperCase()}
+                  </span>
+                </h1>
               </div>
 
-              <div className='space-y-6'>
-                <div className='flex items-start gap-4'>
-                  <div className='flex items-center justify-center w-12 h-12 bg-color-primary rounded-lg flex-shrink-0'>
-                    <svg
-                      className={`${
-                        company.dark ? 'text-white' : 'text-black'
-                      } w-7 h-7`}
-                      fill='currentColor'
-                      viewBox='0 0 24 24'
-                    >
-                      <path d='M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z' />
-                    </svg>
-                  </div>
-                  <div>
-                    <h3 className='text-xl font-bold text-color-title-light mb-2'>
-                      Pasión por los Autos
-                    </h3>
-                    <p className='text-color-text-light leading-relaxed'>
-                      Nuestra historia comenzó con una pasión genuina por los
-                      automóviles. Cada vehículo que seleccionamos es elegido
-                      con el mismo amor y dedicación que ponemos en nuestro
-                      trabajo diario.
-                    </p>
-                  </div>
-                </div>
-
-                <div className='flex items-start gap-4'>
-                  <div className='flex items-center justify-center w-12 h-12 bg-color-primary rounded-lg flex-shrink-0'>
-                    <svg
-                      className={`${
-                        company.dark ? 'text-white' : 'text-black'
-                      } w-7 h-7`}
-                      fill='currentColor'
-                      viewBox='0 0 24 24'
-                    >
-                      <path d='M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z' />
-                    </svg>
-                  </div>
-                  <div>
-                    <h3 className='text-xl font-bold text-color-title-light mb-2'>
-                      Atención al Cliente
-                    </h3>
-                    <p className='text-color-text-light leading-relaxed'>
-                      Creemos que cada cliente merece una experiencia
-                      personalizada. Nos tomamos el tiempo para entender tus
-                      necesidades y encontrar el vehículo perfecto que se adapte
-                      a tu estilo de vida.
-                    </p>
-                  </div>
-                </div>
-
-                <div className='flex items-start gap-4'>
-                  <div className='flex items-center justify-center w-12 h-12 bg-color-primary rounded-lg flex-shrink-0'>
-                    <CarIcon
-                      className={`${
-                        company.dark ? 'text-white' : 'text-black'
-                      } w-8 h-8`}
-                    />
-                  </div>
-                  <div>
-                    <h3 className='text-xl font-bold text-color-title-light mb-2'>
-                      Experiencia
-                    </h3>
-                    <p className='text-color-text-light leading-relaxed'>
-                      Nuestro conocimiento del mercado automotriz nos permite
-                      ofrecerte las mejores opciones con un servicio profesional
-                      y confiable en cada etapa del proceso.
-                    </p>
-                  </div>
-                </div>
+              {/* Texto principal - 2 párrafos */}
+              <div className='space-y-4 text-color-text-light text-base md:text-lg leading-relaxed'>
+                <p>
+                  Somos una concesionaria dedicada a brindar la mejor
+                  experiencia en la compra y venta de vehículos. Ofrecemos un
+                  servicio personalizado y transparente, con un amplio
+                  inventario de vehículos nuevos y usados cuidadosamente
+                  seleccionados para garantizar calidad y confiabilidad.
+                </p>
+                <p>
+                  Nuestro equipo de profesionales está disponible para
+                  asesorarte en cada paso del proceso, desde la búsqueda hasta
+                  la financiación y el servicio post-venta. En {company.name},
+                  nos esforzamos por construir relaciones de confianza a largo
+                  plazo, ofreciendo vehículos de calidad y un servicio
+                  excepcional.
+                </p>
               </div>
+
+              {/* Firma */}
+              <div className='pt-4 mt-6 border-t border-white/10'></div>
             </motion.div>
           </div>
         </div>
       </section>
 
       {/* Sección de valores */}
-      <section className='pb-16 md:pb-24 relative'>
+      <section className='py-16 md:py-24 relative bg-gradient-to-b from-transparent via-color-bg-secondary/30 to-transparent'>
         <div className='max-w-7xl mx-auto px-4'>
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
             viewport={{ once: true }}
-            className='text-center mb-16'
+            className='text-center mb-12 md:mb-16'
           >
-            <h2 className='text-3xl md:text-4xl lg:text-5xl font-bold leading-tight mb-6 text-color-title-light'>
+            <h2 className='text-3xl md:text-4xl lg:text-5xl font-alumni_sans uppercase font-bold leading-tight mb-4 text-white'>
               Nuestros <span className='text-color-primary-light'>Valores</span>
             </h2>
+            <div className='w-24 h-1 bg-color-primary mx-auto rounded-full'></div>
           </motion.div>
 
-          <div className='grid grid-cols-1 lg:grid-cols-3 gap-8'>
-            {/* Valor 1 */}
+          <div className='grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8'>
+            {/* Valor 1 - Transparencia */}
             <motion.div
-              initial={{ opacity: 0, y: 30 }}
+              initial={{ opacity: 0, y: 50 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.1 }}
               viewport={{ once: true }}
-              className='text-center group'
+              className='relative'
             >
-              <div className='bg-color-bg-secondary backdrop-blur-sm rounded-xl p-6 border border-neutral-800 h-full'>
-                <div className='w-16 h-16 bg-color-primary rounded-xl flex items-center justify-center mx-auto mb-4'>
-                  <svg
-                    className={`${
-                      company.dark ? 'text-white' : 'text-black'
-                    } w-8 h-8`}
-                    fill='currentColor'
-                    viewBox='0 0 24 24'
-                  >
-                    <path d='M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z' />
-                  </svg>
+              <div className='relative bg-gradient-to-br from-color-bg-secondary to-color-bg-secondary/80 backdrop-blur-sm rounded-2xl p-8 md:p-10 border border-neutral-800/50 h-full'>
+                {/* Icono destacado */}
+                <div className='relative mb-6'>
+                  <div className='absolute inset-0 bg-color-primary/20 rounded-2xl blur-xl'></div>
+                  <div className='relative w-20 h-20 bg-gradient-to-br from-color-primary to-color-primary/80 rounded-2xl flex items-center justify-center mx-auto shadow-lg'>
+                    <svg
+                      className={`${
+                        company.dark ? 'text-white' : 'text-black'
+                      } w-10 h-10`}
+                      fill='currentColor'
+                      viewBox='0 0 24 24'
+                    >
+                      <path d='M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z' />
+                    </svg>
+                  </div>
                 </div>
-                <h3 className='text-lg font-bold text-color-title-light mb-2'>
-                  Transparencia
-                </h3>
-                <p className='text-color-text-light lg:text-lg leading-relaxed text-balance'>
-                  Información clara y honesta sobre cada vehículo
-                </p>
+
+                {/* Contenido */}
+                <div className='text-center'>
+                  <h3 className='text-2xl md:text-3xl font-bold text-white mb-4 font-alumni_sans uppercase'>
+                    Transparencia
+                  </h3>
+                  <p className='text-color-text-light text-base md:text-lg leading-relaxed'>
+                    Información clara y honesta sobre cada vehículo
+                  </p>
+                </div>
               </div>
             </motion.div>
 
-            {/* Valor 2 */}
+            {/* Valor 2 - Calidad */}
             <motion.div
-              initial={{ opacity: 0, y: 30 }}
+              initial={{ opacity: 0, y: 50 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.2 }}
               viewport={{ once: true }}
-              className='text-center group'
+              className='relative'
             >
-              <div className='bg-color-bg-secondary backdrop-blur-sm rounded-xl p-6 border border-neutral-800 h-full'>
-                <div className='w-16 h-16 bg-color-primary rounded-xl flex items-center justify-center mx-auto mb-4'>
-                  <svg
-                    className={`${
-                      company.dark ? 'text-white' : 'text-black'
-                    } w-8 h-8`}
-                    fill='currentColor'
-                    viewBox='0 0 24 24'
-                  >
-                    <path d='M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z' />
-                  </svg>
+              <div className='relative bg-gradient-to-br from-color-bg-secondary to-color-bg-secondary/80 backdrop-blur-sm rounded-2xl p-8 md:p-10 border border-neutral-800/50 h-full'>
+                {/* Icono destacado */}
+                <div className='relative mb-6'>
+                  <div className='absolute inset-0 bg-color-primary/20 rounded-2xl blur-xl'></div>
+                  <div className='relative w-20 h-20 bg-gradient-to-br from-color-primary to-color-primary/80 rounded-2xl flex items-center justify-center mx-auto shadow-lg'>
+                    <svg
+                      className={`${
+                        company.dark ? 'text-white' : 'text-black'
+                      } w-10 h-10`}
+                      fill='currentColor'
+                      viewBox='0 0 24 24'
+                    >
+                      <path d='M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z' />
+                    </svg>
+                  </div>
                 </div>
-                <h3 className='text-lg font-bold text-color-title-light mb-2'>
-                  Calidad
-                </h3>
-                <p className='text-color-text-light lg:text-lg leading-relaxed text-balance'>
-                  Vehículos seleccionados con los más altos estándares
-                </p>
+
+                {/* Contenido */}
+                <div className='text-center'>
+                  <h3 className='text-2xl md:text-3xl font-bold text-white mb-4 font-alumni_sans uppercase'>
+                    Calidad
+                  </h3>
+                  <p className='text-color-text-light text-base md:text-lg leading-relaxed'>
+                    Vehículos seleccionados con los más altos estándares
+                  </p>
+                </div>
               </div>
             </motion.div>
 
-            {/* Valor 3 */}
+            {/* Valor 3 - Compromiso */}
             <motion.div
-              initial={{ opacity: 0, y: 30 }}
+              initial={{ opacity: 0, y: 50 }}
               whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.4 }}
+              transition={{ duration: 0.6, delay: 0.3 }}
               viewport={{ once: true }}
-              className='text-center group'
+              className='relative'
             >
-              <div className='bg-color-bg-secondary backdrop-blur-sm rounded-xl p-6 border border-neutral-800 h-full'>
-                <div className='w-16 h-16 bg-color-primary rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300'>
-                  <CompromisoIcon
-                    className={`${
-                      company.dark ? 'text-white' : 'text-black'
-                    } w-10 h-8`}
-                  />
+              <div className='relative bg-gradient-to-br from-color-bg-secondary to-color-bg-secondary/80 backdrop-blur-sm rounded-2xl p-8 md:p-10 border border-neutral-800/50 h-full'>
+                {/* Icono destacado */}
+                <div className='relative mb-6'>
+                  <div className='absolute inset-0 bg-color-primary/20 rounded-2xl blur-xl'></div>
+                  <div className='relative w-20 h-20 bg-gradient-to-br from-color-primary to-color-primary/80 rounded-2xl flex items-center justify-center mx-auto shadow-lg'>
+                    <svg
+                      className={`${
+                        company.dark ? 'text-white' : 'text-black'
+                      } w-10 h-10`}
+                      fill='currentColor'
+                      viewBox='0 0 24 24'
+                    >
+                      <path d='M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z' />
+                    </svg>
+                  </div>
                 </div>
-                <h3 className='text-lg font-bold text-color-title-light mb-2'>
-                  Compromiso
-                </h3>
-                <p className='text-color-text-light lg:text-lg leading-relaxed text-balance'>
-                  Dedicación total a satisfacer las necesidades de nuestros
-                  clientes
-                </p>
+
+                {/* Contenido */}
+                <div className='text-center'>
+                  <h3 className='text-2xl md:text-3xl font-bold text-white mb-4 font-alumni_sans uppercase'>
+                    Compromiso
+                  </h3>
+                  <p className='text-color-text-light text-base md:text-lg leading-relaxed'>
+                    Dedicación total a satisfacer las necesidades de nuestros
+                    clientes
+                  </p>
+                </div>
               </div>
             </motion.div>
           </div>
