@@ -1,23 +1,26 @@
 export const company = {
-  dark: false,
+  dark: true,
   darkmode: true,
   shortAdress: true,
   favicon: false,
   price: true,
   secondaryColor: false,
   objectCover: '50%',
-  id: 'hfautos',
-  name: 'HF Autos',
-  adress: 'Gral. Rodríguez km 54.5',
-  city: 'Colectora Acceso Oeste',
-  email: 'hf.autosok@gmail.com',
-  instagram: 'hfautos_',
-  facebook: null,
-  whatsapp: ['1158307117'],
-  googlemapsLink: 'https://maps.app.goo.gl/5SKHqYn4PA7GoPY48',
+  id: 'sportscar',
+  name: 'Sport’s Car',
+  adress: 'Av. Sagrada Familia 1059',
+  city: 'Córdoba',
+  email: 'sportscar@gmail.com',
+  instagram: 'sportscar.usados',
+  facebook: 'https://www.facebook.com/sportscar.usados/',
+  whatsapp: ['3514031815', '3513516947'],
+  googlemapsLink: 'https://maps.app.goo.gl/1mQEjX19Rmcgna549',
   googlemaps:
-    'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3284.665142729279!2d-58.97462082339288!3d-34.587338556634755!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bc8f0052a726fb%3A0x6087c1d03755c24c!2sHF%20Autos!5e0!3m2!1ses-419!2sar!4v1763997380453!5m2!1ses-419!2sar',
-  openDays: ['Lunes a Viernes 09:00 a 19:00hs', 'Sábado y Domingo Cerrado'],
+    'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d851.4812270875127!2d-64.23137057144527!3d-31.38863399838548!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x943299fdd4e0c1f9%3A0xe7b14c15174debad!2sSPORTSCAR!5e0!3m2!1ses-419!2sar!4v1764769252356!5m2!1ses-419!2sar',
+  openDays: [
+    'Lunes a Viernes 9 a 13 y 15 a 18:30hs',
+    'Sábado y Domingo Cerrado',
+  ],
   footer:
     'Compra y Venta de Autos: Vehículos seleccionados, atención personalizada.',
 };
@@ -26,8 +29,8 @@ export const API_BASE_URL = 'https://dealership.agenciagrvity.com';
 export const TENANT = 'accotto-automotores';
 
 export const metadataCompany = {
-  metadataBase: 'https://hfautos.vercel.app/',
-  title: 'HF Autos - Compra y Venta de Autos',
+  metadataBase: 'https://sportscarcba.vercel.app/',
+  title: 'Sport’s Car - Compra y Venta de Autos',
   description:
     'Compra y Venta de Autos: Vehículos seleccionados, atención personalizada.',
 };

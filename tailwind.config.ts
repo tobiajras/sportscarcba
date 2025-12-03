@@ -14,9 +14,9 @@ const config: Config = {
         roboto: ['var(--font-roboto)', 'sans-serif'],
       },
       colors: {
-        'color-primary': '#55FF2B',
-        'color-primary-dark': '#2BEB00',
-        'color-primary-light': '#80FB09',
+        'color-primary': '#FF1721',
+        'color-primary-dark': '#FF000B',
+        'color-primary-light': '#FF2A2D',
         'color-primary-admin': '#E9262C',
         'color-primary-dark-admin': '#F0161C',
         'color-secondary': '#144BFF',

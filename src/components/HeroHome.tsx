@@ -83,8 +83,10 @@ const HeroHome = () => {
               >
                 <span
                   className={`${
-                    company.dark ? 'text-white' : 'text-black'
-                  } relative z-10 flex items-center justify-center gap-2 font-semibold text-base md:text-lg`}
+                    company.dark
+                      ? 'text-white font-medium'
+                      : 'text-black font-semibold'
+                  } relative z-10 flex items-center justify-center gap-2 text-base md:text-lg`}
                 >
                   Ver Catálogo
                   <svg
