@@ -6,7 +6,6 @@ import Image from 'next/image';
 import FinanciacionIcon from './icons/FinanciacionIcon';
 import AtencionIcon from './icons/AtencionIcon';
 import { company } from '@/app/constants/constants';
-import CarFilledIcon from './icons/CarFilledIcon';
 
 const beneficios = [
   {

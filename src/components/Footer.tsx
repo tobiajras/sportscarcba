@@ -4,8 +4,6 @@ import { navigation } from '@/app/constants/constants';
 import { company } from '@/app/constants/constants';
 
 import Image from 'next/image';
-import InstagramIcon from './icons/InstagramIcon';
-import FacebookIcon from './icons/FacebookIcon';
 import LocationIcon from './icons/LocationIcon';
 
 import Link from 'next/link';
